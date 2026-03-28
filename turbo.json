@@ -18,8 +18,7 @@
 			"persistent": true
 		},
 		"db:push": {
-			"cache": false,
-			"inputs": [".env.local"]
+			"cache": false
 		},
 		"db:generate": {
 			"cache": false
@@ -34,8 +33,7 @@
 		},
 		"db:start": {
 			"cache": false,
-			"persistent": true,
-			"inputs": [".env.local"]
+			"persistent": true
 		},
 		"db:stop": {
 			"cache": false
