@@ -1,0 +1,17 @@
+{$SERVICE_URL} {
+	handle /api/auth/* {
+		reverse_proxy server:3000
+	}
+
+	handle /rpc* {
+		reverse_proxy server:3000
+	}
+
+	handle /api/* {
+		reverse_proxy server:3000
+	}
+
+	handle {
+		reverse_proxy web:3001
+	}
+}

@@ -1,0 +1,3 @@
+{
+  "extends": "@tmpstack/config/tsconfig.base.json"
+}

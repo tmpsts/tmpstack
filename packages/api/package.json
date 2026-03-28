@@ -1,0 +1,28 @@
+{
+  "name": "@tmpstack/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@orpc/client": "catalog:",
+    "@orpc/openapi": "catalog:",
+    "@orpc/server": "catalog:",
+    "@orpc/zod": "catalog:",
+    "@tmpstack/auth": "workspace:*",
+    "@tmpstack/db": "workspace:*",
+    "@tmpstack/env": "workspace:*",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@tmpstack/config": "workspace:*",
+    "hono": "catalog:",
+    "typescript": "^5"
+  }
+}
